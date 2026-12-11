@@ -9,7 +9,7 @@ function App() {
 
     <>
       <h1>Learning React From ChaiCode.com</h1>
-      <p> this is subheading   </p>
+      <p> Changed the subtitle  </p>
     </>
     
     
